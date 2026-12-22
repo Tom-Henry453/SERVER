@@ -1,0 +1,10 @@
+commit=922f26a
+date=2026-12-22 11:08:08
+kernel=6.18.44-fc-v4990
+cpu=Intel(R) Xeon(R) Processor @ 2.30GHz, 4 cores (virtual machine)
+compiler=g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+perf=perf version 6.8.12
+bpftrace=bpftrace v0.20.2
+fortio=1.69.4
+load=closed loop, 25 connections, keep-alive off, GET /
+recording=on-CPU 12s at 999 Hz (task-clock), off-CPU 12s (every context switch)

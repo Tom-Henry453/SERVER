@@ -1,0 +1,24 @@
+logger (1 thread)      idle: cv.wait           0.88
+logger (1 thread)      running on a core       0.11
+logger (1 thread)      ready, no free core     0.02
+logger (1 thread)      other                   0.01
+main (1 thread)        idle: accept            0.60
+main (1 thread)        running on a core       0.21
+main (1 thread)        ready, no free core     0.11
+main (1 thread)        other                   0.10
+other                  running on a core       0.01
+workers (4 threads)    idle: cv.wait           1.39
+workers (4 threads)    client: recv            1.37
+workers (4 threads)    running on a core       0.96
+workers (4 threads)    ready, no free core     0.31
+workers (4 threads)    other                   0.01
+sum (6 threads)                                6.08
+
+handle_client is 68.1% of on-CPU time. Inside it:
+  map_request_to_file     36.5%
+  try_send_all            19.1%
+  open_file               13.5%
+  __close                 12.5%
+  receive_request          9.0%
+  parse_request            1.7%
+  build_http_response      1.3%

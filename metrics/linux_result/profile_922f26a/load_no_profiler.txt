@@ -1,0 +1,41 @@
+{"ts":1797937650.907307,"level":"info","r":1,"file":"logger.go","line":298,"msg":"Log level is now 5 Critical (was 2 Info)"}
+Fortio 1.69.4 running at 0 queries per second, 4->4 procs, for 8s: http://127.0.0.1:4221/
+Aggregated Function Time : count 247791 avg 0.00080655369 +/- 0.0004954 min 6.68e-05 max 0.016286293 sum 199.856745
+# target 50% 0.000699601
+# target 75% 0.00096508
+# target 90% 0.00129872
+# target 99% 0.0024878
+# target 99.9% 0.00570942
+Error cases : count 0 avg 0 +/- 0 min 0 max 0 sum 0
+# Socket and IP used for each connection:
+[0] 9908 socket used, resolved to 127.0.0.1:4221, connection timing : count 9908 avg 0.00015852248 +/- 0.0002471 min 1.1999e-05 max 0.006161295 sum 1.57064069
+[1] 9892 socket used, resolved to 127.0.0.1:4221, connection timing : count 9892 avg 0.00015582181 +/- 0.000249 min 1.0958e-05 max 0.009105468 sum 1.54138939
+[2] 9910 socket used, resolved to 127.0.0.1:4221, connection timing : count 9910 avg 0.00015468773 +/- 0.0002294 min 1.2554e-05 max 0.006042033 sum 1.53295537
+[3] 9995 socket used, resolved to 127.0.0.1:4221, connection timing : count 9995 avg 0.00015733259 +/- 0.0002337 min 1.2539e-05 max 0.007314437 sum 1.57253923
+[4] 9873 socket used, resolved to 127.0.0.1:4221, connection timing : count 9873 avg 0.00015332485 +/- 0.0002125 min 1.282e-05 max 0.004788543 sum 1.51377624
+[5] 9957 socket used, resolved to 127.0.0.1:4221, connection timing : count 9957 avg 0.00015484693 +/- 0.0002198 min 1.1361e-05 max 0.005860945 sum 1.54181085
+[6] 9881 socket used, resolved to 127.0.0.1:4221, connection timing : count 9881 avg 0.00015443094 +/- 0.0002282 min 1.255e-05 max 0.006512374 sum 1.52593211
+[7] 10020 socket used, resolved to 127.0.0.1:4221, connection timing : count 10020 avg 0.00015305312 +/- 0.0002139 min 1.1449e-05 max 0.005986157 sum 1.53359224
+[8] 9956 socket used, resolved to 127.0.0.1:4221, connection timing : count 9956 avg 0.00015178946 +/- 0.0002135 min 1.1409e-05 max 0.004453266 sum 1.51121584
+[9] 9957 socket used, resolved to 127.0.0.1:4221, connection timing : count 9957 avg 0.0001522757 +/- 0.0002323 min 1.238e-05 max 0.007256941 sum 1.51620913
+[10] 9893 socket used, resolved to 127.0.0.1:4221, connection timing : count 9893 avg 0.00015562382 +/- 0.0002564 min 1.2096e-05 max 0.011330254 sum 1.53958645
+[11] 9810 socket used, resolved to 127.0.0.1:4221, connection timing : count 9810 avg 0.0001584554 +/- 0.0002829 min 1.1638e-05 max 0.010739698 sum 1.55444748
+[12] 9972 socket used, resolved to 127.0.0.1:4221, connection timing : count 9972 avg 0.00015558813 +/- 0.0002428 min 1.1742e-05 max 0.008557074 sum 1.55152479
+[13] 9961 socket used, resolved to 127.0.0.1:4221, connection timing : count 9961 avg 0.00015735893 +/- 0.0002481 min 1.1884e-05 max 0.008556755 sum 1.56745233
+[14] 9917 socket used, resolved to 127.0.0.1:4221, connection timing : count 9917 avg 0.00015691847 +/- 0.0002635 min 1.0902e-05 max 0.009262407 sum 1.55616048
+[15] 9911 socket used, resolved to 127.0.0.1:4221, connection timing : count 9911 avg 0.00015570651 +/- 0.000263 min 1.2149e-05 max 0.011119503 sum 1.54320718
+[16] 9997 socket used, resolved to 127.0.0.1:4221, connection timing : count 9997 avg 0.00015462003 +/- 0.0002388 min 1.2371e-05 max 0.005377752 sum 1.5457364
+[17] 9887 socket used, resolved to 127.0.0.1:4221, connection timing : count 9887 avg 0.00015626884 +/- 0.0002211 min 1.267e-05 max 0.004863403 sum 1.54503002
+[18] 9889 socket used, resolved to 127.0.0.1:4221, connection timing : count 9889 avg 0.00015376733 +/- 0.0002221 min 1.2313e-05 max 0.005553985 sum 1.52060513
+[19] 9913 socket used, resolved to 127.0.0.1:4221, connection timing : count 9913 avg 0.00015540838 +/- 0.0002536 min 1.2493e-05 max 0.009978099 sum 1.54056324
+[20] 9898 socket used, resolved to 127.0.0.1:4221, connection timing : count 9898 avg 0.00015415077 +/- 0.0002432 min 1.2976e-05 max 0.006985008 sum 1.52578433
+[21] 9846 socket used, resolved to 127.0.0.1:4221, connection timing : count 9846 avg 0.00015503454 +/- 0.0002277 min 1.1665e-05 max 0.006170679 sum 1.52647005
+[22] 9926 socket used, resolved to 127.0.0.1:4221, connection timing : count 9926 avg 0.00015798075 +/- 0.0002619 min 1.1488e-05 max 0.011745991 sum 1.56811691
+[23] 9828 socket used, resolved to 127.0.0.1:4221, connection timing : count 9828 avg 0.00015621516 +/- 0.0002476 min 1.1e-05 max 0.005990037 sum 1.53528261
+[24] 9819 socket used, resolved to 127.0.0.1:4221, connection timing : count 9819 avg 0.00015633614 +/- 0.0002447 min 1.2031e-05 max 0.006184474 sum 1.53506452
+Sockets used: 247816 (for perfect keepalive, would be 25)
+Uniform: false, Jitter: false, Catchup allowed: true
+IP addresses distribution:
+127.0.0.1:4221: 247816
+Code 200 : 247791 (100.0 %)
+All done 247791 calls (plus 25 warmup) 0.807 ms avg, 30972.7 qps

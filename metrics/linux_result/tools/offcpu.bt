@@ -1,0 +1,20 @@
+// Off-CPU time per stack for one process. $1 = server PID, $2 = seconds.
+// "prev" is the thread leaving the core, "next" the thread taking it.
+rawtracepoint:sched_switch
+{
+  $prev = (struct task_struct *)arg1;
+  $next = (struct task_struct *)arg2;
+  if ($prev->tgid == $1) {
+    @start[$prev->pid] = nsecs;
+    @us[$prev->pid] = ustack(perf, 60);
+    @ks[$prev->pid] = kstack(perf, 60);
+    @kind[$prev->pid] = arg3 == 0 ? 0 : 1;   // 0 = still runnable (preempted), 1 = blocked
+  }
+  if ($next->tgid == $1 && @start[$next->pid]) {
+    @off_us[@kind[$next->pid], @us[$next->pid], @ks[$next->pid]] = sum((nsecs - @start[$next->pid]) / 1000);
+    @switches[@kind[$next->pid]] = count();
+    delete(@start[$next->pid]);
+  }
+}
+interval:s:$2 { exit(); }
+END { clear(@start); clear(@us); clear(@ks); clear(@kind); }
